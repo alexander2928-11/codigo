@@ -1,0 +1,28 @@
+*{ 
+    background-color: blue;
+    color: rgb(34, 3, 3);
+    font-size: 20px;
+    background-color:#CE5937;
+    text-align: left;
+    padding: 5px; 
+}
+.segundo_parrafo {
+    background-color: green;
+    color: black;
+    font-size: 25px;
+    text-align: center;
+    padding: 10px;
+    border: 0cqick solid black;
+}
+.segundo_parrafo#id {
+    background-color: yellow;
+    color: rgb(163, 11, 11);
+    font-size: 30px;
+    text-align: right;
+    padding: 15px;
+}
+.parrafo_estilado {
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    text-decoration: underline;
+} 
